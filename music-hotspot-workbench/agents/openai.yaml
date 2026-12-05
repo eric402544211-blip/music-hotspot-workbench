@@ -1,0 +1,4 @@
+interface:
+  display_name: "热点监控工作台.大冰的小屋"
+  short_description: "按日期积累音乐、话题、视频与全网总热点日报"
+  default_prompt: "使用 $music-hotspot-workbench 生成今天的热点日报，更新我的工作台。"
